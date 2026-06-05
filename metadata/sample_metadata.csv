@@ -1,0 +1,127 @@
+sample,title,disease,tissue
+GSM2309518,Bicep_DM1_1,myotonic dystrophy type 1,Bicep muscle
+GSM2309519,Bicep_DM1_2,myotonic dystrophy type 1,Bicep muscle
+GSM2309520,Bicep_DM1_3,myotonic dystrophy type 1,Bicep muscle
+GSM2309521,Bicep_DM1_4,myotonic dystrophy type 1,Bicep muscle
+GSM2309522,Bicep_Duchenne_5,Duchenne muscular dystrophy,Bicep muscle
+GSM2309523,Deltoid_DM1_1,myotonic dystrophy type 1,Deltoid muscle
+GSM2309524,Deltoid_DM1_2,myotonic dystrophy type 1,Deltoid muscle
+GSM2309525,Deltoid_DM1_3,myotonic dystrophy type 1,Deltoid muscle
+GSM2309526,Diaphragm_DM1_1,myotonic dystrophy type 1,Diaphragm muscle
+GSM2309527,Diaphragm_DM1_2,myotonic dystrophy type 1,Diaphragm muscle
+GSM2309528,Diaphragm_DM1_3,myotonic dystrophy type 1,Diaphragm muscle
+GSM2309529,Digitorum_DM1_1,myotonic dystrophy type 1,Digitorum muscle
+GSM2309530,Gastroc_DM1_1,myotonic dystrophy type 1,Gastrocnemius muscle
+GSM2309531,Gastroc_DM1_2,myotonic dystrophy type 1,Gastrocnemius muscle
+GSM2309532,Gastroc_DM2_3,myotonic dystrophy type 1,Gastrocnemius muscle
+GSM2309533,Gastroc_Duchenne_4,Duchenne muscular dystrophy,Gastrocnemius muscle
+GSM2309534,Heart_Control_1,None,Heart
+GSM2309535,Heart_Control_2,None,Heart
+GSM2309536,Heart_Control_3,None,Heart
+GSM2309537,Heart_DM1_10,myotonic dystrophy type 1,Heart
+GSM2309538,Heart_DM1_11,myotonic dystrophy type 1,Heart
+GSM2309539,Heart_DM1_12,myotonic dystrophy type 1,Heart
+GSM2309540,Heart_DM1_13,myotonic dystrophy type 1,Heart
+GSM2309541,Heart_DM1_14,myotonic dystrophy type 1,Heart
+GSM2309542,Heart_DM1_15,myotonic dystrophy type 1,Heart
+GSM2309543,Heart_DM1_19,myotonic dystrophy type 1,Heart
+GSM2309544,Heart_DM1_7,myotonic dystrophy type 1,Heart
+GSM2309545,Heart_DM1_8,myotonic dystrophy type 1,Heart
+GSM2309546,Heart_DM1_9,myotonic dystrophy type 1,Heart
+GSM2309547,Heart_DM2_20,myotonic dystrophy type 1,Heart
+GSM2309548,Pectoral_DM2_1,myotonic dystrophy type 2,Pectoral muscle
+GSM2309549,Quad_Control_1,None,Quadriceps muscle
+GSM2309550,Quad_Control_10,None,Quadriceps muscle
+GSM2309551,Quad_Control_11,None,Quadriceps muscle
+GSM2309552,Quad_Control_12,None,Quadriceps muscle
+GSM2309553,Quad_Control_2,None,Quadriceps muscle
+GSM2309554,Quad_Control_3,None,Quadriceps muscle
+GSM2309555,Quad_Control_4,None,Quadriceps muscle
+GSM2309556,Quad_Control_5,None,Quadriceps muscle
+GSM2309557,Quad_Control_6,None,Quadriceps muscle
+GSM2309558,Quad_Control_7,None,Quadriceps muscle
+GSM2309559,Quad_Control_8,None,Quadriceps muscle
+GSM2309560,Quad_Control_9,None,Quadriceps muscle
+GSM2309561,Quad_DM1_1,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309562,Quad_DM1_13,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309563,Quad_DM1_14,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309564,Quad_DM1_15,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309565,Quad_DM1_16,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309566,Quad_DM1_17,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309567,Quad_DM1_18,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309568,Quad_DM1_19,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309569,Quad_DM1_2,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309570,Quad_DM1_20,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309571,Quad_DM1_21,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309572,Quad_DM1_22,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309573,Quad_DM1_23,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309574,Quad_DM1_24,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309575,Quad_DM1_25,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309576,Quad_DM1_26,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309577,Quad_DM1_27,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309578,Quad_DM1_3,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309579,Quad_DM1_4,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309580,Quad_DM2_5,myotonic dystrophy type 1,Quadriceps muscle
+GSM2309581,Quad_Duchenne_28,Duchenne muscular dystrophy,Quadriceps muscle
+GSM2309582,Rectus_Femoris_DM1_1,myotonic dystrophy type 1,Rectus femoris muscle
+GSM2309583,Skeletal_Muscle_DM1_1,myotonic dystrophy type 1,Muscle
+GSM2309584,Soleus_DM1_1,myotonic dystrophy type 1,Soleus muscle
+GSM2309585,Tibialis_Control_1,None,Tibialis anterior muscle
+GSM2309586,Tibialis_Control_10,None,Tibialis anterior muscle
+GSM2309587,Tibialis_Control_11,None,Tibialis anterior muscle
+GSM2309588,Tibialis_Control_2,None,Tibialis anterior muscle
+GSM2309589,Tibialis_Control_3,None,Tibialis anterior muscle
+GSM2309590,Tibialis_Control_4,None,Tibialis anterior muscle
+GSM2309591,Tibialis_Control_5,None,Tibialis anterior muscle
+GSM2309592,Tibialis_Control_6,None,Tibialis anterior muscle
+GSM2309593,Tibialis_Control_7,None,Tibialis anterior muscle
+GSM2309594,Tibialis_Control_8,None,Tibialis anterior muscle
+GSM2309595,Tibialis_Control_9,None,Tibialis anterior muscle
+GSM2309596,Tibialis_DM1_12,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309597,Tibialis_DM1_13,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309598,Tibialis_DM1_14,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309599,Tibialis_DM1_15,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309600,Tibialis_DM1_16,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309601,Tibialis_DM1_17,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309602,Tibialis_DM1_18,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309603,Tibialis_DM1_19,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309604,Tibialis_DM1_20,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309605,Tibialis_DM1_21,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309606,Tibialis_DM1_22,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309607,Tibialis_DM1_23,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309608,Tibialis_DM1_24,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309609,Tibialis_DM1_25,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309610,Tibialis_DM1_26,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309611,Tibialis_DM1_27,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309612,Tibialis_DM1_28,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309613,Tibialis_DM1_29,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309614,Tibialis_DM1_30,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309615,Tibialis_DM1_31,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309616,Tibialis_DM1_32,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309617,Tibialis_DM1_33,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309618,Tibialis_DM1_34,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309619,Tibialis_DM1_35,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309620,Tibialis_DM1_36,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309621,Tibialis_DM1_37,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309622,Tibialis_DM1_38,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309623,Tibialis_DM1_39,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309624,Tibialis_DM1_40,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309625,Tibialis_DM1_41,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309626,Tibialis_DM1_42,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309627,Tibialis_DM1_43,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309628,Tibialis_DM1_44,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309629,Tibialis_DM1_45,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309630,Tibialis_DM1_46,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309631,Tibialis_DM1_47,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309632,Tibialis_DM1_48,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309633,Tibialis_DM1_49,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309634,Tibialis_DM1_50,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309635,Tibialis_DM1_51,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309636,Tibialis_DM1_52,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309637,Tibialis_DM1_53,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309638,Tibialis_DM1_54,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309639,Tibialis_DM1_55,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309640,Tibialis_DM1_56,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309641,Tibialis_DM1_57,myotonic dystrophy type 1,Tibialis anterior muscle
+GSM2309642,Tibialis_Duchenne_58,Duchenne muscular dystrophy,Tibialis anterior muscle
+GSM2309643,Tricep_Control_1,None,Tricep muscle

@@ -1,0 +1,144 @@
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# =========================
+
+# Jupyter
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# Virtual Environments
+
+# =========================
+
+venv/
+env/
+ENV/
+.venv/
+conda-meta/
+
+# =========================
+
+# IDEs
+
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+
+# Operating System Files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+
+# Logs
+
+# =========================
+
+*.log
+
+# =========================
+
+# Temporary Files
+
+# =========================
+
+*.tmp
+*.temp
+
+# =========================
+
+# Python Build Files
+
+# =========================
+
+build/
+dist/
+*.egg-info/
+
+# =========================
+
+# Testing & Coverage
+
+# =========================
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+
+# Large NGS Files
+
+# =========================
+
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.bai
+
+# =========================
+
+# Alignment Outputs
+
+# =========================
+
+alignment/
+star_index/
+
+# =========================
+
+# R Files
+
+# =========================
+
+.Rhistory
+.RData
+
+# =========================
+
+# Cytoscape Sessions
+
+# =========================
+
+*.cys
+
+# =========================
+
+# Keep Project Outputs
+
+# =========================
+
+!README.md
+!requirements.txt
+!DM1_workflow.png
+
+!data/
+!metadata/
+!docs/
+!figures/
+results/
+!scripts/
+!environment/
+!notebooks/

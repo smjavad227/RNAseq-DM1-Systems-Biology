@@ -1,0 +1,159 @@
+├── RNAseq_DM1_Project
+│   ├── .gitignore
+│   ├── DM1_workflow.png
+│   ├── project_tree.txt
+│   ├── README.md
+│   ├── requirements.txt
+│   ├── data
+│   │   ├── processed
+│   │   │   ├── annotated_counts.csv
+│   │   │   ├── dm1_tibialis_counts.csv
+│   │   │   ├── filtered_counts.csv
+│   │   │   ├── normalized_counts.csv
+│   │   ├── raw
+│   │   │   ├── GSE86356_raw_counts_GRCh38.p13_NCBI.tsv.gz
+│   │   │   ├── Human.GRCh38.p13.annot.tsv.gz
+│   │   ├── raw_fastq
+│   │   ├── regulatory
+│   │   │   ├── trrust_rawdata.human.tsv
+│   ├── docs
+│   │   ├── Wang_2019_DM1_Transcriptome.pdf
+│   │   ├── supplementary
+│   │   │   ├── figs1_ddy432.pdf
+│   │   │   ├── figs2_ddy432.pdf
+│   │   │   ├── figs3_ddy432.pdf
+│   │   │   ├── figs4_ddy432.pdf
+│   │   │   ├── supplementary_material_ddy432.docx
+│   │   │   ├── tables3_ddy432.xlsx
+│   │   │   ├── table_s1_ddy432.xlsx
+│   │   │   ├── table_s2_ddy432.xlsx
+│   │   │   ├── table_s4_ddy432.xls
+│   │   │   ├── table_s5_ddy432.xlsx
+│   ├── environment
+│   ├── figures
+│   │   ├── dge
+│   │   │   ├── ma_plot.png
+│   │   │   ├── top50_deg_heatmap.png
+│   │   │   ├── volcano_plot.png
+│   │   ├── enrichment
+│   │   │   ├── go_bp_top20.png
+│   │   │   ├── kegg_top20.png
+│   │   │   ├── reactome_top20.png
+│   │   ├── networks
+│   │   │   ├── DM1_TF_HubGene_Network
+│   │   │   │   ├── DM1_TF_HubGene_Network.pdf
+│   │   ├── qc
+│   │   │   ├── normalized_boxplot.png
+│   │   │   ├── normalized_density.png
+│   │   │   ├── pca_plot.png
+│   │   │   ├── sample_dendrogram.png
+│   ├── metadata
+│   │   ├── dm1_tibialis_metadata.csv
+│   │   ├── GSE86356_series_matrix.txt.gz
+│   │   ├── sample_metadata.csv
+│   ├── notebooks
+│   ├── results
+│   │   ├── DEG_results.csv
+│   │   ├── DEG_results_annotated.csv
+│   │   ├── dge
+│   │   │   ├── top20_downregulated.csv
+│   │   │   ├── top20_upregulated.csv
+│   │   ├── enrichment
+│   │   │   ├── go_bp_results.csv
+│   │   │   ├── kegg_results.csv
+│   │   │   ├── reactome_results.csv
+│   │   ├── fastqc
+│   │   │   ├── fastqc_index.txt
+│   │   │   ├── fastqc_run.log
+│   │   ├── networks
+│   │   │   ├── Bottleneck_top20_clean.csv
+│   │   │   ├── cytohubba_overlap_diagnostics.csv
+│   │   │   ├── Degree_top20_clean.csv
+│   │   │   ├── DM1_FINAL_BIOLOGICAL_INTEGRATION.csv
+│   │   │   ├── EPC_top20_clean.csv
+│   │   │   ├── final_consensus_hub_genes.csv
+│   │   │   ├── final_weighted_hub_genes.csv
+│   │   │   ├── hub_genes_annotated.csv
+│   │   │   ├── hub_genes_annotated_FIXED.csv
+│   │   │   ├── hub_genes_CLEAN.csv
+│   │   │   ├── hub_genes_final.csv
+│   │   │   ├── hub_genes_python.csv
+│   │   │   ├── hub_gene_symbols.csv
+│   │   │   ├── MCC_top20_clean.csv
+│   │   │   ├── network_summary.txt
+│   │   │   ├── node_attributes.csv
+│   │   │   ├── string_input_genes.txt
+│   │   │   ├── string_network_raw.tsv
+│   │   │   ├── string_network_raw.tsv_BottleNeck_top20 default node.csv
+│   │   │   ├── string_network_raw.tsv_Degree_top20 default node.csv
+│   │   │   ├── string_network_raw.tsv_EPC_top20 default node.csv
+│   │   │   ├── string_network_raw.tsv_MCC_top20 default node.csv
+│   │   │   ├── string_test.tsv
+│   │   │   ├── TF_hub_gene_edge_list.csv
+│   │   │   ├── TF_network_CYTOSCAPE_FINAL.csv
+│   │   │   ├── TF_network_standard.csv
+│   │   │   ├── TF_ranked.csv
+│   │   │   ├── TF_summary_table.csv
+│   │   │   ├── therapeutic_ranked_genes.csv
+│   │   │   ├── top10_therapeutic_candidates.csv
+│   │   ├── qc
+│   │   │   ├── pca_coordinates.csv
+│   │   │   ├── pca_variance_explained.csv
+│   │   │   ├── sample_correlation.csv
+│   │   │   ├── sample_correlation_matrix.csv
+│   ├── scripts
+│   │   ├── 01_data_inspection.py
+│   │   ├── 02_metadata_inspection.py
+│   │   ├── 03_build_metadata.py
+│   │   ├── 04_select_dm1_tibialis.py
+│   │   ├── 05_build_count_matrix.py
+│   │   ├── 06_gene_filtering.py
+│   │   ├── 07_add_gene_annotation.py
+│   │   ├── 08_deseq2_normalization.py
+│   │   ├── 09a_pca.py
+│   │   ├── 09b_sample_correlation.py
+│   │   ├── 09b_sample_correlation_old.py
+│   │   ├── 09c_sample_clustering.py
+│   │   ├── 09d_boxplot_normalized.py
+│   │   ├── 09e_density_normalized.py
+│   │   ├── 10b_annotate_deg_results.py
+│   │   ├── 10_differential_expression.py
+│   │   ├── 11_volcano_plot.py
+│   │   ├── 12_ma_plot.py
+│   │   ├── 13_top20_upregulated.py
+│   │   ├── 14_top20_downregulated.py
+│   │   ├── 15_1_final_hub_clean.py
+│   │   ├── 15_1_fix_hub_gene_mapping.py
+│   │   ├── 15_1_hub_gene_annotation.py
+│   │   ├── 15_2_therapeutic_ranking.py
+│   │   ├── 15_3_dm1_interpretation.py
+│   │   ├── 15_4_final_biological_integration.py
+│   │   ├── 15_top50_deg_heatmap.py
+│   │   ├── 16_go_enrichment.py
+│   │   ├── 17_kegg_enrichment.py
+│   │   ├── 18_reactome_enrichment.py
+│   │   ├── 19_string_gene_list.py
+│   │   ├── 20_test_string_api.py
+│   │   ├── 21_download_string_network.py
+│   │   ├── 22_network_summary.py
+│   │   ├── 23_hub_gene_analysis.py
+│   │   ├── 24_convert_hub_to_symbols.py
+│   │   ├── 25_cytohubba_standardization.py
+│   │   ├── 26b_cytohubba_overlap_diagnostics.py
+│   │   ├── 26_final_consensus_hub_genes.py
+│   │   ├── 27_weighted_hub_ranking.py
+│   │   ├── 28_fastqc_pipeline.py
+│   │   ├── 29_trimming_pipeline.py
+│   │   ├── 30_alignment_pipeline.py
+│   │   ├── 31_featurecounts_pipeline.py
+│   │   ├── check_project_structure.py
+│   │   ├── dm1_workflow_corrected.py
+│   │   ├── fix_01_inspect_hub_files.py
+│   │   ├── fix_02_check_clean_files.py
+│   │   ├── full_project_structure.txt
+│   │   ├── prepare_node_attributes.py
+│   │   ├── test_pydeseq2.py
+│   │   ├── TF_12_2_A.py
+│   │   ├── TF_13_1_STANDARD.py
+│   │   ├── TF_13_2_RANK.py
+│   │   ├── TF_14_1_CYTOSCAPE_FINAL.py
