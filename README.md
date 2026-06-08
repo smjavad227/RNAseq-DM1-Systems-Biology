@@ -180,11 +180,10 @@ Consensus and weighted ranking approaches were used to identify robust candidate
 
 ### Regulatory Analysis
 
-Transcription factor inference was performed using curated regulatory resources including:
-
-* TRRUST
-* ChEA
-* JASPAR
+* TRRUST v2 database
+* TF–target interaction analysis
+* Regulatory network construction
+* Identification of candidate upstream regulators
 
 ### Therapeutic Prioritization
 
